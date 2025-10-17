@@ -1,0 +1,25 @@
+es:
+  hello: "Hola mundo"
+  activerecord:
+    models:
+      estudiante: "Estudiante"
+      estudiantes: "Estudiantes"
+    attributes:
+      estudiante:
+        nombres: "Nombres"
+        apellidos: "Apellidos"
+        carrera: "Carrera"
+        carnet: "Carnet"
+  helpers:
+    submit:
+      create: "Crear %{model}"
+      update: "Actualizar %{model}"
+      submit: "Guardar %{model}"
+  views:
+    actions:
+      new: "Nuevo %{model}"
+      edit: "Editar %{model}"
+      destroy: "Eliminar %{model}"
+      show: "Mostrar %{model}"
+      back: "Volver"
+      confirm: "¿Estás seguro?"

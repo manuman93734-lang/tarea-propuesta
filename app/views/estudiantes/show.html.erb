@@ -1,0 +1,14 @@
+<h1>Detalles del Estudiante</h1>
+
+<div class="formulario">
+  <p><strong>Nombres:</strong> <%= @estudiante.nombres %></p>
+  <p><strong>Apellidos:</strong> <%= @estudiante.apellidos %></p>
+  <p><strong>Carrera:</strong> <%= @estudiante.carrera %></p>
+  <p><strong>Carnet:</strong> <%= @estudiante.carnet %></p>
+</div>
+
+<div class="acciones">
+  <%= link_to "Editar", edit_estudiante_path(@estudiante), class: "btn btn-primary" %>
+  <%= link_to "Volver", estudiantes_path, class: "btn btn-secondary" %>
+</div>
+

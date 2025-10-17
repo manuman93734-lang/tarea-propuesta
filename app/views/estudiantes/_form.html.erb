@@ -1,0 +1,37 @@
+<%= form_with(model: estudiante, local: true, class: "formulario") do |form| %>
+  <% if estudiante.errors.any? %>
+    <div class="alert">
+      <h2><%= pluralize(estudiante.errors.count, "error") %> impidieron guardar el estudiante:</h2>
+      <ul>
+        <% estudiante.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="campo">
+    <%= form.label :nombres %>
+    <%= form.text_field :nombres, class: "input-text" %>
+  </div>
+
+  <div class="campo">
+    <%= form.label :apellidos %>
+    <%= form.text_field :apellidos, class: "input-text" %>
+  </div>
+
+  <div class="campo">
+    <%= form.label :carrera %>
+    <%= form.text_field :carrera, class: "input-text" %>
+  </div>
+
+  <div class="campo">
+    <%= form.label :carnet %>
+    <%= form.text_field :carnet, class: "input-text" %>
+  </div>
+
+  <div class="acciones">
+    <%= form.submit "Guardar Estudiante", class: "btn btn-primary" %>
+  </div>
+<% end %>
+

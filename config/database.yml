@@ -1,0 +1,22 @@
+
+default: &default
+  adapter: mysql2
+  encoding: utf8mb4
+  pool: 5
+  username: debian
+  password: ruby1
+  host: localhost
+
+development:
+  <<: *default
+  database: Datos_estudiante_development
+
+test:
+  <<: *default
+  database: Datos_estudiante_test
+
+production:
+  <<: *default
+  database: Datos_estudiante_production
+  username: Datos_estudiante
+  password: <%= ENV["DATOS_ESTUDIANTE_DATABASE_PASSWORD"] %>
